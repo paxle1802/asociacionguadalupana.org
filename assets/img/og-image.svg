@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Fraunces, Georgia, serif">
+  <rect width="1200" height="630" fill="#fafaf7"/>
+
+  <g transform="translate(100 110)">
+    <circle cx="50" cy="50" r="48" fill="none" stroke="#c08a1f" stroke-width="2.5"/>
+    <text x="50" y="65" text-anchor="middle" font-size="42" font-weight="700" fill="#c08a1f" letter-spacing="0.5">AG</text>
+  </g>
+
+  <text x="100" y="320" fill="#0f0f0f" font-size="84" font-weight="700" letter-spacing="-2">Asociacion Guadalupana</text>
+  <line x1="100" y1="370" x2="200" y2="370" stroke="#c08a1f" stroke-width="3"/>
+  <text x="100" y="430" fill="#5a5a55" font-size="34" font-family="Inter, sans-serif">A 501(c)(3) nonprofit serving El Dorado County, California.</text>
+  <text x="100" y="475" fill="#5a5a55" font-size="34" font-family="Inter, sans-serif">Education · Health · Cultural pride · Since 2017.</text>
+</svg>

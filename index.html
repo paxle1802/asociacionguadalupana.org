@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title data-i18n="meta.title">Asociacion Guadalupana — El Dorado County Nonprofit</title>
+  <meta name="description"
+        data-i18n-attr="meta.description:content"
+        content="Asociacion Guadalupana — a 501(c)(3) nonprofit empowering El Dorado County families through education, health access, and cultural programs." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Asociacion Guadalupana" />
+  <meta property="og:description"
+        content="A 501(c)(3) nonprofit serving El Dorado County: education, health access, and cultural pride." />
+  <meta property="og:image" content="assets/img/og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <script>
+    (function () {
+      try {
+        var stored = window.localStorage.getItem('ag-lang');
+        if (stored === 'en' || stored === 'es') document.documentElement.lang = stored;
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ag: {
+              bg: '#fafaf7',
+              surface: '#ffffff',
+              ink: '#0f0f0f',
+              muted: '#5a5a55',
+              border: '#e5e1d8',
+              accent: '#c08a1f',
+              'accent-deep': '#8f6310',
+              'accent-soft': '#f5ebd2',
+            },
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-ag-bg text-ag-ink antialiased">
+
+  <a href="#main"
+     class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-ag-ink focus:text-ag-bg focus:px-4 focus:py-2 focus:rounded"
+     data-i18n="meta.skipLink">
+    Skip to main content
+  </a>
+
+  <!-- ========== Header ========== -->
+  <header class="sticky top-0 z-40 bg-ag-bg/85 backdrop-blur border-b border-ag-border">
+    <div class="max-w-5xl mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3"
+         aria-label="Asociacion Guadalupana home"
+         data-i18n-attr="meta.homeLabel:aria-label">
+        <img src="assets/img/logo.svg" alt="" class="w-8 h-8" />
+        <span class="font-display font-bold text-base md:text-lg text-ag-ink">Asociacion Guadalupana</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-ag-muted">
+        <a href="#about" class="hover:text-ag-ink transition" data-i18n="nav.about">About</a>
+        <a href="#programs" class="hover:text-ag-ink transition" data-i18n="nav.programs">Programs</a>
+        <a href="#leadership" class="hover:text-ag-ink transition" data-i18n="nav.leadership">Leadership</a>
+        <a href="#contact" class="hover:text-ag-ink transition" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <button id="lang-toggle"
+              type="button"
+              class="inline-flex items-center gap-1.5 rounded-full border border-ag-border px-3 py-1.5 text-sm font-medium text-ag-muted hover:border-ag-ink hover:text-ag-ink transition"
+              data-i18n-attr="meta.langToggleLabel:aria-label">
+        <i data-lucide="languages" aria-hidden="true"></i>
+        <span data-i18n="meta.langToggleText">ES</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== Hero ========== -->
+    <section class="border-b border-ag-border">
+      <div class="max-w-4xl mx-auto px-4 md:px-6 py-20 md:py-32 text-center">
+        <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-6"
+           data-i18n="hero.eyebrow">501(c)(3) nonprofit · El Dorado County, CA</p>
+        <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight"
+            data-i18n="hero.title">
+          Empowering our community through education, health &amp; cultural pride.
+        </h1>
+        <p class="mt-7 text-lg md:text-xl text-ag-muted max-w-2xl mx-auto"
+           data-i18n="hero.sub">
+          Serving Spanish-speaking families across El Dorado County since 2017.
+        </p>
+        <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+          <a href="#get-involved"
+             class="inline-flex items-center gap-2 rounded-full bg-ag-ink text-ag-bg px-6 py-3 text-sm font-semibold hover:bg-ag-accent-deep transition"
+             data-i18n="hero.ctaPrimary">Get Involved</a>
+          <a href="#about"
+             class="inline-flex items-center gap-2 rounded-full text-ag-ink px-6 py-3 text-sm font-semibold hover:text-ag-accent-deep transition"
+             data-i18n="hero.ctaSecondary">Our Mission →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Stats Strip ========== -->
+    <section class="border-b border-ag-border" aria-label="Organization at a glance">
+      <div class="max-w-5xl mx-auto px-4 md:px-6 py-10 md:py-12 grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-6">
+        <div>
+          <p class="stat-number">2017</p>
+          <p class="mt-2 text-xs uppercase tracking-widest text-ag-muted" data-i18n="stats.foundedLabel">Founded</p>
+        </div>
+        <div>
+          <p class="stat-number" data-i18n="stats.statusValue">501(c)(3)</p>
+          <p class="mt-2 text-xs uppercase tracking-widest text-ag-muted" data-i18n="stats.statusLabel">Public charity</p>
+        </div>
+        <div>
+          <p class="stat-number" data-i18n="stats.volunteersValue">100%</p>
+          <p class="mt-2 text-xs uppercase tracking-widest text-ag-muted" data-i18n="stats.volunteersLabel">Volunteer-run</p>
+        </div>
+        <div>
+          <p class="stat-number" data-i18n="stats.areaValue">El Dorado</p>
+          <p class="mt-2 text-xs uppercase tracking-widest text-ag-muted" data-i18n="stats.areaLabel">County served</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== About / Mission ========== -->
+    <section id="about" class="py-20 md:py-28">
+      <div class="max-w-3xl mx-auto px-4 md:px-6">
+        <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-4"
+           data-i18n="about.eyebrow">Our Mission</p>
+        <h2 class="font-display text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight"
+            data-i18n="about.title">Building bridges to opportunity.</h2>
+        <p class="mt-8 text-lg leading-relaxed text-ag-muted"
+           data-i18n="about.body">
+          Asociacion Guadalupana is committed to educating Limited English Proficiency speaking
+          residents and empowering individuals to effectively access local health care, community
+          resources, and educational programs that contribute to a better and more proactive lifestyle.
+        </p>
+
+        <div class="mt-10 pt-8 border-t border-ag-border flex items-start gap-5">
+          <div class="shrink-0 w-10 h-10 rounded-full bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center">
+            <i data-lucide="badge-check" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="font-display font-bold text-ag-ink" data-i18n="about.badgeTitle">Tax-Deductible</p>
+            <p class="mt-1 text-sm text-ag-muted" data-i18n="about.badgeBody">
+              Recognized 501(c)(3) public charity since January 2017. EIN 91-1879961.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Programs ========== -->
+    <section id="programs" class="py-20 md:py-28 border-t border-ag-border">
+      <div class="max-w-5xl mx-auto px-4 md:px-6">
+        <div class="max-w-2xl">
+          <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-4"
+             data-i18n="programs.eyebrow">What We Do</p>
+          <h2 class="font-display text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight"
+              data-i18n="programs.title">Three pillars of community service.</h2>
+          <p class="mt-5 text-lg text-ag-muted" data-i18n="programs.sub">
+            Practical support, delivered with cultural understanding.
+          </p>
+        </div>
+
+        <div class="mt-14 grid gap-px bg-ag-border md:grid-cols-3 border border-ag-border rounded-2xl overflow-hidden">
+          <article class="bg-ag-bg p-7 md:p-8">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-5">
+              <i data-lucide="graduation-cap" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl" data-i18n="programs.education.title">Community Education</h3>
+            <p class="mt-3 text-ag-muted text-[15px] leading-relaxed" data-i18n="programs.education.body">
+              Workshops and one-on-one guidance helping limited English proficiency residents
+              navigate schools, government services, and life skills.
+            </p>
+          </article>
+
+          <article class="bg-ag-bg p-7 md:p-8">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-5">
+              <i data-lucide="heart-pulse" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl" data-i18n="programs.health.title">Health Access</h3>
+            <p class="mt-3 text-ag-muted text-[15px] leading-relaxed" data-i18n="programs.health.body">
+              Connecting families to local clinics, insurance enrollment, mental health resources,
+              and preventive care information in their preferred language.
+            </p>
+          </article>
+
+          <article class="bg-ag-bg p-7 md:p-8">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-5">
+              <i data-lucide="palette" aria-hidden="true"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl" data-i18n="programs.cultural.title">Cultural Programs</h3>
+            <p class="mt-3 text-ag-muted text-[15px] leading-relaxed" data-i18n="programs.cultural.body">
+              Celebrating Mexican-American heritage through events such as Día de los Muertos,
+              the Sugar Skull Art Walk, and traditional community gatherings.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Leadership ========== -->
+    <section id="leadership" class="py-20 md:py-28 border-t border-ag-border">
+      <div class="max-w-3xl mx-auto px-4 md:px-6">
+        <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-4"
+           data-i18n="leadership.eyebrow">Our Team</p>
+        <h2 class="font-display text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight"
+            data-i18n="leadership.title">Volunteer leadership.</h2>
+        <p class="mt-5 text-lg text-ag-muted" data-i18n="leadership.sub">
+          A small, dedicated team rooted in El Dorado County.
+        </p>
+
+        <div class="mt-12 grid gap-px bg-ag-border sm:grid-cols-2 border border-ag-border rounded-2xl overflow-hidden">
+          <article class="bg-ag-bg p-7 md:p-8 flex items-center gap-5">
+            <span class="monogram shrink-0" aria-hidden="true">JS</span>
+            <div>
+              <h3 class="font-display font-bold text-lg" data-i18n="leadership.silva.name">Jennifer Silva</h3>
+              <p class="mt-0.5 text-sm text-ag-muted" data-i18n="leadership.silva.role">President</p>
+            </div>
+          </article>
+          <article class="bg-ag-bg p-7 md:p-8 flex items-center gap-5">
+            <span class="monogram shrink-0" aria-hidden="true">RF</span>
+            <div>
+              <h3 class="font-display font-bold text-lg" data-i18n="leadership.french.name">Rose French</h3>
+              <p class="mt-0.5 text-sm text-ag-muted" data-i18n="leadership.french.role">Secretary</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Get Involved ========== -->
+    <section id="get-involved" class="py-20 md:py-28 border-t border-ag-border">
+      <div class="max-w-3xl mx-auto px-4 md:px-6">
+        <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-4"
+           data-i18n="getInvolved.eyebrow">Join Us</p>
+        <h2 class="font-display text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight"
+            data-i18n="getInvolved.title">Volunteer, partner, or simply learn more.</h2>
+        <p class="mt-6 text-lg text-ag-muted" data-i18n="getInvolved.body">
+          We are an all-volunteer organization. Whether you have an hour or a long-term skill to share,
+          your support multiplies our community impact.
+        </p>
+        <a href="mailto:rose.french@asociacionguadalupana.org"
+           class="mt-9 inline-flex items-center gap-2 rounded-full bg-ag-ink text-ag-bg px-6 py-3 text-sm font-semibold hover:bg-ag-accent-deep transition">
+          <i data-lucide="mail" aria-hidden="true"></i>
+          <span data-i18n="getInvolved.cta">Email Rose French</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section id="contact" class="py-20 md:py-28 border-t border-ag-border">
+      <div class="max-w-5xl mx-auto px-4 md:px-6">
+        <div class="max-w-2xl">
+          <p class="uppercase tracking-[0.2em] text-xs font-medium text-ag-accent-deep mb-4"
+             data-i18n="contact.eyebrow">Reach Out</p>
+          <h2 class="font-display text-3xl md:text-5xl font-bold leading-[1.1] tracking-tight"
+              data-i18n="contact.title">Contact us.</h2>
+        </div>
+
+        <div class="mt-12 grid gap-px bg-ag-border md:grid-cols-4 border border-ag-border rounded-2xl overflow-hidden">
+          <div class="bg-ag-bg p-6 md:p-7">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-4">
+              <i data-lucide="map-pin" aria-hidden="true"></i>
+            </div>
+            <p class="font-display font-bold text-sm" data-i18n="contact.addressLabel">Mailing Address</p>
+            <p class="mt-2 text-sm text-ag-muted leading-relaxed" data-i18n="contact.address">
+              5696 Dolomite Dr<br />El Dorado, CA 95623
+            </p>
+          </div>
+
+          <div class="md:col-span-2 bg-ag-bg p-6 md:p-7">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-4">
+              <i data-lucide="mail" aria-hidden="true"></i>
+            </div>
+            <p class="font-display font-bold text-sm" data-i18n="contact.emailLabel">Email</p>
+            <a href="mailto:rose.french@asociacionguadalupana.org"
+               class="mt-2 inline-block text-ag-ink font-medium hover:text-ag-accent-deep break-words">
+              rose.french@asociacionguadalupana.org
+            </a>
+          </div>
+
+          <div class="bg-ag-bg p-6 md:p-7">
+            <div class="w-10 h-10 rounded-lg bg-ag-accent-soft text-ag-accent-deep flex items-center justify-center mb-4">
+              <i data-lucide="compass" aria-hidden="true"></i>
+            </div>
+            <p class="font-display font-bold text-sm" data-i18n="contact.areaLabel">Area Served</p>
+            <p class="mt-2 text-sm text-ag-muted leading-relaxed" data-i18n="contact.area">
+              El Dorado County and the greater Sacramento – Roseville – Folsom region.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="border-t border-ag-border py-14">
+    <div class="max-w-5xl mx-auto px-4 md:px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-6 text-sm text-ag-muted">
+      <div class="flex items-center gap-3">
+        <img src="assets/img/logo.svg" alt="" class="w-8 h-8" />
+        <p class="font-display italic text-ag-accent-deep" data-i18n="footer.tagline">
+          Educación · Salud · Cultura
+        </p>
+      </div>
+      <div class="space-y-1">
+        <p data-i18n="footer.legal">
+          Asociacion Guadalupana is a 501(c)(3) public charity. Donations are tax-deductible to the extent allowed by law.
+        </p>
+        <p>
+          <span data-i18n="footer.ein">EIN 91-1879961</span>
+          <span class="mx-2 text-ag-border">·</span>
+          <span data-i18n="footer.copyright">© 2026 Asociacion Guadalupana. All rights reserved.</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/i18n.js"></script>
+</body>
+</html>
